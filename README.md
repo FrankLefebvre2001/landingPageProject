@@ -1,0 +1,1 @@
+This project will be a simple landing page for a business website, which will demonstrate competence in basic HTML, CSS, and flex layout concepts.
